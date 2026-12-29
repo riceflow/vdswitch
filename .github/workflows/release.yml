@@ -27,7 +27,7 @@ jobs:
 
       - name: Build vdswitch.exe
         shell: cmd
-        run: python -m PyInstaller --onefile --noconsole --name vdswitch --distpath dist --workpath build/pyinstaller --specpath build --icon vdswitch.ico --add-data "vdswitch.ico;." vdswitch.py
+        run: python -m PyInstaller --onefile --noconsole --name vdswitch --distpath dist --workpath build\pyinstaller --specpath build --icon "%CD%\vdswitch.ico" --add-data "%CD%\vdswitch.ico;." vdswitch.py
 
       - name: Package release ZIP
         shell: pwsh
